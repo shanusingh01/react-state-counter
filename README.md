@@ -1,16 +1,81 @@
-# React + Vite
+# 🔢 React State Counter
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A basic React project demonstrating state management, lazy initialization, and dynamic updates using the `useState` hook.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Tech Stack
 
-## React Compiler
+* React
+* Vite
+* JavaScript
+* CSS
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## ✨ Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* Counter with increment functionality
+* Lazy initialization using a function
+* Functional state updates
+* Simple and clean UI
+
+---
+
+## 📚 What I Learned
+
+* Using the `useState` hook
+* Lazy initialization (`useState(init)`)
+* Updating state using previous value
+* Understanding component re-rendering
+
+---
+
+## 📸 Screenshot
+
+![Project Screenshot](./Screenshot.png)
+
+---
+
+## ▶️ Run Locally
+
+Clone the project:
+
+```bash
+git clone https://github.com/shanusingh01/react-state-counter.git
+```
+
+Go to project folder:
+
+```bash
+cd react-state-counter
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the project:
+
+```bash
+npm run dev
+```
+
+---
+
+## 📌 Note
+
+This is a beginner-level project built while learning React state management concepts.
+
+---
+
+## ⭐ Future Improvements
+
+* Add decrease and reset buttons
+* Improve UI styling
+* Add animations
+* Enhance user interaction
+
+---
